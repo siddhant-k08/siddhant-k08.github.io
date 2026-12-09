@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common/handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.snapcap.android",
+      "sha256_cert_fingerprints": [
+        "D1:D7:39:A4:44:A2:6F:C7:81:DE:F1:E5:9C:F3:BB:46:07:C5:11:81:BE:CF:A9:F7:F4:48:96:C4:5F:AF:C0:D7",
+        "FA:C6:17:45:DC:09:03:78:6F:B9:ED:E6:2A:96:2B:39:9F:73:48:F0:BB:6F:89:9B:83:32:66:75:91:03:3B:9C"
+      ]
+    }
+  }
+]
